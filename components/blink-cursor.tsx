@@ -2,7 +2,8 @@
 
 // Blinking cursor animation for the home page.
 
-import React, { useEffect, useState } from "react";
+import type React from "react";
+import { useEffect, useState } from "react";
 
 const BlinkCursor: React.FC = () => {
   const [visible, setVisible] = useState(true);
