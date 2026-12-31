@@ -5,8 +5,9 @@ export default function Docs() {
         Under Construction
       </h1>
       <p className="max-w-xl text-lg text-muted-foreground sm:text-xl">
-        This page is currently under construction. Please check back later for updates.
+        This page is currently under construction. Please check back later for
+        updates.
       </p>
     </div>
-  )
+  );
 }
