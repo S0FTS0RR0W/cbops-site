@@ -7,7 +7,7 @@ import HomeCards from "@/components/home-cards";
 const selfHatredTypedText =
   "Surprisingly good at building things, remarkably bad at being a person.";
 
-const typingSpeed = 50; // adjust as needed. or... dont.
+const typingSpeed = 55; // adjust as needed. or... dont.
 
 export default function Home() {
   const [typedText, setTypedText] = useState("");
