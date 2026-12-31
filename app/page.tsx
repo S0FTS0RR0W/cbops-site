@@ -3,8 +3,8 @@ import BlinkCursor from "@/components/blink-cursor";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-between p-24">
-      <h1 className="text-3xl font-bold">
+    <div className="flex flex-1 flex-col items-center justify-between gap-12 px-6 py-16 sm:px-12 lg:px-24">
+      <h1 className="text-3xl font-bold sm:text-4xl">
         cbops.cloud
         <BlinkCursor />
       </h1>

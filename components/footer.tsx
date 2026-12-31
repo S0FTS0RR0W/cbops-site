@@ -1,13 +1,14 @@
-export function Footer() {
-    return (
-        <footer className="border-t border-t-slate-200">
-            <div className="container py-8">
-                <p className="text-center text-sm text-muted-foreground">
-                    &copy; {new Date().getFullYear()} 2027 Charlie Brown. All rights reserved.
-                </p>
-            </div>
-        </footer>
-    )
-}
+import MiniNav from "@/components/mini-nav"
 
-//add mini navbar at some point.
+export function Footer() {
+  return (
+    <footer className="mt-auto border-t border-border bg-card">
+      <div className="container mx-auto px-4">
+        <MiniNav />
+        <p className="border-t border-border py-5 text-center text-sm text-muted-foreground">
+          &copy; 2026 Charlie Brown. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  )
+}
